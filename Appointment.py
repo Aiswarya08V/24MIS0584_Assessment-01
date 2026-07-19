@@ -5,4 +5,4 @@ print("Patient Registration Module ")
 
 print("Login Feature")
 
-print("Patient Login")
+print("Doctor Login")
